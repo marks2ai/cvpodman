@@ -1,0 +1,72 @@
+# ========================================
+# ROS 2 / Colcon
+# ========================================
+build/
+install/
+log/
+.colcon/
+*.log
+
+# Cache de ROS2
+*.pyc
+__pycache__/
+*.so
+*.pyo
+
+# Archivos de pruebas de launch
+*.launch.pyc
+*.launch.pyo
+
+# ========================================
+# Podman / Containers
+# ========================================
+# Imágenes generadas localmente
+*.tar
+*.img
+
+# Volúmenes temporales
+volumes/
+mnt/
+tmp/
+*.pid
+*.sock
+
+# Archivos de redes
+networks/
+
+# ========================================
+# Systemd / Quadlet (archivos generados)
+# ========================================
+# Mantén solo los .container que escribes tú
+*.service
+*.target
+
+# ========================================
+# Python / Workspace
+# ========================================
+.env
+.venv/
+venv/
+*.egg-info/
+.eggs/
+dist/
+pip-wheel-metadata/
+
+# ========================================
+# Archivos OS / IDE
+# ========================================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ========================================
+# Logs generales
+# ========================================
+*.out
+*.err
+*.tmp
+*.bak
+*.log

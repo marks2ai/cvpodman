@@ -1,0 +1,1 @@
+podman machine inspect | ConvertFrom-Json | % { $_.Network } | Format-List

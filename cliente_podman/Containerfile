@@ -1,0 +1,12 @@
+FROM python:3.11-slim
+
+ENV PIP_DISABLE_PIP_VERSION_CHECK=1 \
+    PYTHONUNBUFFERED=1
+
+RUN pip install --no-cache-dir opencv-python-headless==4.10.0.84 flask
+
+WORKDIR /app
+COPY cliente.py /app/cliente.py
+
+EXPOSE 8080
+CMD ["python", "/app/cliente.py"]
